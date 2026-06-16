@@ -1,0 +1,3 @@
+- Used Pycharm
+- Installed uv package manager from here in cli powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+- cd <project name> and uv init to install add the pyproject.toml
