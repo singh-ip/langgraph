@@ -14,3 +14,4 @@
 - Chatboat feel: If we use the message schema like messages: list, it will only return the AI model responses. However, if we want to preserve the questions that user asked we need to change the state to: Annotated[list, add_messages]. We have added a reducer function add_messages that langgraph provides. Now it will have HumanMessage and AIMessage as response.
 - Tools for chatboat: In order to fetch the latest content which current model does not provide, for example stock prices, we need to provide tools or custom functionality to chatboat, which we are going to build
 - 4_tool_call: We use bind_tools function that init_chat_model has as a built in method
+- We also add ToolNode and tools_condition in add_node and add_edege respectively in order to bind these custom tools
