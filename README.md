@@ -15,3 +15,4 @@
 - Tools for chatboat: In order to fetch the latest content which current model does not provide, for example stock prices, we need to provide tools or custom functionality to chatboat, which we are going to build
 - 4_tool_call: We use bind_tools function that init_chat_model has as a built in method
 - We also add ToolNode and tools_condition in add_node and add_edege respectively in order to bind these custom tools
+- Connecting to agent: We need to send the response back to the chatboat so that it can analyze and respond intelligently
