@@ -16,3 +16,8 @@
 - 4_tool_call: We use bind_tools function that init_chat_model has as a built in method
 - We also add ToolNode and tools_condition in add_node and add_edege respectively in order to bind these custom tools
 - Connecting to agent: We need to send the response back to the chatboat so that it can analyze and respond intelligently
+- Memory keeper: In order to provide the current context to the agent, we use MemorySaver that langgraph checkpoint provides
+- Langsmith: Can import it and add the annotation over the def in order to track the used tokens as @traceable
+- Human in the loop (HITL): Can use interupt function that HITL provides for prompting the users about their decision if there are questions involving user's input
+
+Code reference https://github.com/codebasics/langgraph-crash-course
