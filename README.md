@@ -2,3 +2,9 @@
 - Installed uv package manager from here in cli powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 - cd <project name> and uv init to install add the pyproject.toml
 - Run: uv add langgraph python-dotenv notebook. This will create venv (virtual environment) and all the dependencies under .venv, also .toml dependencies will also include these new additions. Also, uv.lock file will have the updated information about the new dependencies bases of .venv changes.
+- Jupytor notebook: We are adding a simple graph file (1_simple_graph) to display how nodes and edges work. Node is any work process that will be represented by a function. There will be edges that will connect nodes. There will be a starting and ending state. Here we are taking example of INR to USD conversion flow. We will showcase how the entire process binds using langraph (connecting one node to another using edges, which is the path between 2 nodes).
+- TypeDict: Python is a dynamically typed language. We use this for type hinting. We will use this to mention data type of the members. We will create a state that will be used in the entire flow as reference.
+- PortfolioState: This will be used as type benchmark for the starting state of nodes (like we derive type objects in typescript) and will reference them as output object type for the state objects, so that their keys and the return types match this types declared in this class.
+- The nodes: def functions that we create in 1_simple_graph represent each node.
+- When a particular section of the code is completed, in pycharm we need to do ctrl+enter and it compiles that section of code and lets us write a new section of code
+- Display graph: The last lines of code in 1_simple_graph show cases how the flow is working as a graph. If we run that section, it will display the created graph/flow that showcases nodes, edges and state relation.
