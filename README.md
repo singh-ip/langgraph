@@ -8,3 +8,4 @@
 - The nodes: def functions that we create in 1_simple_graph represent each node.
 - When a particular section of the code is completed, in pycharm we need to do ctrl+enter and it compiles that section of code and lets us write a new section of code
 - Display graph: The last lines of code in 1_simple_graph show cases how the flow is working as a graph. If we run that section, it will display the created graph/flow that showcases nodes, edges and state relation.
+- 2_graph_with_condition: We are using the conditional edge here to support the currencies conditionally bases the use case amongst inr and eur. 
