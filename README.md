@@ -1,3 +1,4 @@
 - Used Pycharm
 - Installed uv package manager from here in cli powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
 - cd <project name> and uv init to install add the pyproject.toml
+- Run: uv add langgraph python-dotenv notebook. This will create venv (virtual environment) and all the dependencies under .venv, also .toml dependencies will also include these new additions. Also, uv.lock file will have the updated information about the new dependencies bases of .venv changes.
